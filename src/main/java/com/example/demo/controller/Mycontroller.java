@@ -14,7 +14,7 @@ public class Mycontroller {
     public  String healthCheck()
     {
 
-        return "server up";
+        return "serer up";
     }
     
 }
