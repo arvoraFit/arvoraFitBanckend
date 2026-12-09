@@ -1,0 +1,10 @@
+INSERT IGNORE into PRODUCTS values(1110, 'Vage', 232, 22);
+INSERT IGNORE into PRODUCTS values(112, 'Vage', 232, 22);
+INSERT IGNORE into PRODUCTS values(113, 'Vage', 232, 22);
+INSERT IGNORE into PRODUCTS values(114, 'Vage', 232, 22);
+INSERT IGNORE into PRODUCTS values(115, 'Vage', 232, 22);
+INSERT IGNORE into PRODUCTS values(116, 'Vage', 232, 22);
+INSERT IGNORE into PRODUCTS values(117, 'Vage', 232, 22);
+INSERT IGNORE into PRODUCTS values(1118, 'Vage', 232, 22);
+INSERT IGNORE into PRODUCTS values(119, 'Vage', 232, 22);
+INSERT IGNORE into PRODUCTS values(118, 'Vage', 232, 22);
